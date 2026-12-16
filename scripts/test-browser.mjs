@@ -25,7 +25,11 @@ async function inspect(page,path,theme,surface,screen){
   assert.equal(response.status(),path==='/404.html'?404:200);
   await page.locator('main h1').waitFor({state:'attached'});
   await page.evaluate(()=>document.fonts.ready);
-  await page.getByRole('button',{name:'Light theme'}).waitFor({state:'visible'});
+  const destinationLabel=theme==='light'?'Dark theme':'Light theme';
+  const destinationIcon=theme==='light'?'☾':'☀';
+  const toggle=page.getByRole('button',{name:destinationLabel,exact:true});
+  await toggle.waitFor({state:'visible'});
+  assert.equal(await toggle.locator('.station-header__theme-icon').textContent(),destinationIcon);
   assert.equal(await page.locator('html').getAttribute('data-theme'),theme);
   assert.equal(await page.locator('html').getAttribute('data-surface'),surface==='glass'?'glass':null);
   assert.equal(await page.locator('main h1').textContent(),pages[path].title);
@@ -91,15 +95,22 @@ try{
   await run('theme control: keyboard, persistence, manual asset override, reduced motion/transparency',async()=>{
     const p=await context.newPage();await p.goto(server.origin+'/projects/?surface=solid');
     const toggle=p.getByRole('button',{name:'Light theme'});await toggle.waitFor();
-    await toggle.focus();await p.keyboard.press('Space');assert.equal(await toggle.getAttribute('aria-pressed'),'true');
+    await toggle.focus();await p.keyboard.press('Space');
+    const darkAction=p.getByRole('button',{name:'Dark theme',exact:true});
+    await darkAction.waitFor();
+    assert.equal(await darkAction.locator('.station-header__theme-icon').textContent(),'☾');
     assert.equal(await p.locator('html').getAttribute('data-theme'),'light');
     assert(await p.locator('img.theme-mark__light').first().isVisible());
     assert(!await p.locator('img.theme-mark__dark').first().isVisible());
+    await darkAction.focus();await p.keyboard.press('Enter');
+    await toggle.waitFor();assert.equal(await p.locator('html').getAttribute('data-theme'),'dark');
+    assert.equal(await toggle.locator('.station-header__theme-icon').textContent(),'☀');
+    await toggle.click();await darkAction.waitFor();
     await p.locator('nav[aria-label=Primary] a[href="/voices/"]').click();
-    await p.getByRole('button',{name:'Light theme'}).waitFor();
+    await p.getByRole('button',{name:'Dark theme',exact:true}).waitFor();
     assert.equal(await p.locator('html').getAttribute('data-theme'),'light');
     await p.emulateMedia({reducedMotion:'reduce'});
-    await p.goto(server.origin+'/projects/?surface=glass');await p.getByRole('button',{name:'Light theme'}).waitFor();
+    await p.goto(server.origin+'/projects/?surface=glass');await p.getByRole('button',{name:'Dark theme',exact:true}).waitFor();
     assert.equal(await p.locator('.mark-card').first().evaluate(el=>getComputedStyle(el).backdropFilter),'none');
     assert.equal(await p.locator('html').evaluate(el=>getComputedStyle(el).scrollBehavior),'auto');
   });
@@ -107,8 +118,10 @@ try{
   const noStorage=await browser.newContext({colorScheme:'light'});
   await noStorage.addInitScript(()=>Object.defineProperty(window,'localStorage',{get(){throw new Error('storage unavailable')}}));
   await run('storage blocked: preference and toggle continue to work',async()=>{
-    const p=await noStorage.newPage();await p.goto(server.origin+'/');const toggle=p.getByRole('button',{name:'Light theme'});await toggle.waitFor();
-    assert.equal(await p.locator('html').getAttribute('data-theme'),'light');await toggle.click();assert.equal(await p.locator('html').getAttribute('data-theme'),'dark');
+    const p=await noStorage.newPage();await p.goto(server.origin+'/');const toggle=p.getByRole('button',{name:'Dark theme',exact:true});await toggle.waitFor();
+    assert.equal(await p.locator('html').getAttribute('data-theme'),'light');await toggle.click();
+    await p.getByRole('button',{name:'Light theme',exact:true}).waitFor();
+    assert.equal(await p.locator('html').getAttribute('data-theme'),'dark');
   });
   await noStorage.close();
 }finally{

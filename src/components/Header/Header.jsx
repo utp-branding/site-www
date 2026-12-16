@@ -30,9 +30,10 @@ function ThemeToggle() {
     try { localStorage.setItem('ut-theme', next); } catch {}
     setTheme(next);
   }
-  return <button className="station-header__theme" type="button" aria-label="Light theme" aria-pressed={theme === 'light'} hidden={theme === null} onClick={toggle}>
-    <span className="station-header__theme-icon" aria-hidden="true">{theme === 'light' ? '☀' : '☾'}</span>
-    <span>Light theme</span>
+  const destination = theme === 'light' ? 'dark' : 'light';
+  return <button className="station-header__theme" type="button" hidden={theme === null} onClick={toggle}>
+    <span className="station-header__theme-icon" aria-hidden="true">{destination === 'light' ? '☀' : '☾'}</span>
+    <span>{destination === 'light' ? 'Light theme' : 'Dark theme'}</span>
   </button>;
 }
 

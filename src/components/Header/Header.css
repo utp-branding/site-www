@@ -10,7 +10,6 @@
 .station-header__nav a.station-header__work { padding-inline: .8rem; border: 1px solid var(--link); border-radius: var(--radius-sm); }
 .station-header__theme { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; min-height: 44px; padding: .4rem .65rem; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); background: var(--bg-card); font: inherit; font-size: .875rem; color: var(--text); flex-shrink: 0; cursor: pointer; }
 .station-header__theme[hidden] { display: none; }
-.station-header__theme[aria-pressed="true"] { border-color: var(--link); color:var(--link); }
 .station-header__theme:hover { background: var(--bg-hover); }
 .station-header__theme-icon { font-size: 1.15rem; line-height: 1; }
 @media (max-width: 42rem) {
