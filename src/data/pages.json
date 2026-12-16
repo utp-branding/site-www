@@ -1,0 +1,11 @@
+{
+  "/":{"title":"Uncle Tallest Productions","description":"Software, writing and a few shows, brought to you by the fine folks at Uncle Tallest Productions."},
+  "/projects/":{"title":"Projects","description":"The public software and projects from Uncle Tallest Productions."},
+  "/voices/":{"title":"Voices","description":"Weird Wisdom and Off the Rails, two frequencies from the same station."},
+  "/streams/":{"title":"Streams","description":"The Forge: Through My Eyes, Ask Uncle Tallest and the stream."},
+  "/about/":{"title":"About","description":"The studio, the Tinkerer and the Committee of Lunatics."},
+  "/work-with-me/":{"title":"Work with me","description":"Jerry Jackson, aka Uncle Tallest. Agentic tooling, developer relations and contract builds."},
+  "/support/":{"title":"Support","description":"Ways to support Uncle Tallest Productions."},
+  "/brand/":{"title":"Brand kit","description":"Uncle Tallest Productions and project marks, with usage guidance."},
+  "/404.html":{"title":"Page not found","description":"Find your way back to Uncle Tallest Productions."}
+}

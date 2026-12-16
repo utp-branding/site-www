@@ -1,0 +1,7 @@
+.station-footer { border-top: 1px solid var(--border); background: var(--bg-card); }
+.station-footer__inner { max-width: var(--site-width); margin: auto; padding: 1.8rem var(--gutter); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.3rem 2rem; }
+.station-footer__identity { display:flex; align-items:center; gap:.8rem; min-width:0; }
+.station-footer__identity img { display:block; }
+.station-footer__identity address { font-style:normal; font-size:.875rem; overflow-wrap:anywhere; }
+.station-footer__links { display:flex; flex-wrap:wrap; gap:.25rem 1.2rem; align-items:center; }
+.station-footer__links a { padding-block:.55rem; }

@@ -1,0 +1,15 @@
+.mark-card { padding: clamp(1rem, 2vw, 1.65rem); display:flex; flex-direction:column; gap:.7rem; min-width:0; }
+.mark-card__art { width:5.25rem; }
+.mark-card__body { min-width:0; display:flex; flex-direction:column; flex:1; align-items:flex-start; }
+.mark-card__name { font-size:clamp(1.28rem, 1.7vw, 1.65rem); overflow-wrap:anywhere; margin:0 0 .25rem; }
+.mark-card__tagline { color:var(--text); margin:0 0 .7rem; font-weight:600; }
+.mark-card__status { font-size:.8rem; color:var(--text-muted); margin:0 0 .85rem; padding:.18rem .55rem; border:1px solid var(--border-strong); border-radius:var(--radius-sm); }
+.mark-card__description { color:var(--text-muted); margin:0 0 1.1rem; }
+.mark-card__actions { margin-top:auto; display:flex; flex-wrap:wrap; gap:.2rem 1.35rem; align-items:center; }
+.mark-card__actions a { display:inline-block; padding-block:.25rem; }
+.mark-card--featured { display:grid; grid-template-columns:minmax(8rem, 15rem) 1fr; align-items:center; gap:clamp(1rem, 4vw, 3rem); padding:clamp(1.5rem, 4vw, 3rem); }
+.mark-card--featured .mark-card__art { width:100%; display:grid; place-items:center; }
+.mark-card--featured .mark-card__art img { width:min(100%, 12.5rem); }
+.mark-card--featured .mark-card__name { font-size:clamp(1.65rem, 3.3vw, 2.5rem); }
+.mark-card--featured .mark-card__description { max-width:65ch; }
+@media(max-width:36rem) { .mark-card--featured { grid-template-columns:1fr; gap:.75rem; } .mark-card--featured .mark-card__art { width:6.5rem; place-items:start; } }

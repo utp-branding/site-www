@@ -1,0 +1,248 @@
+[
+  {
+    "file": "public/assets/utp-oneline.png",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "stream/bug/utp-oneline.png",
+    "sha256": "b47366959dcf9fe5f95d69f3bafb9389014b7e8c4623a493cafd5828ce0329df"
+  },
+  {
+    "file": "public/assets/utp-tallest.svg",
+    "repository": "utp-canon",
+    "commit": "5990c775011018bfedfc888c502ae417b388e4de",
+    "source": "candidates/design-system/foundry/utp-tallest.svg",
+    "sha256": "007a28c6514d04717e5117b5b3fc28438820648a331ca109afadf0dd7b624f4c"
+  },
+  {
+    "file": "public/assets/utp-tallest-512.png",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/offices/utp-tallest-512.png",
+    "sha256": "68f69a8179f905555823b3f47164cb01acd500165a0ee32e1b90cd86ed7fdbc8"
+  },
+  {
+    "file": "public/assets/mcpsubstrates-icon-dark.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/mcpsubstrates/mcpsubstrates-icon-dark.svg",
+    "sha256": "3fbbf93cc0e213d8c4e6f0ec45e750f20ec4dd6d26b5842c1c02809bf9a1f51c"
+  },
+  {
+    "file": "public/assets/mcpsubstrates-icon-small-dark.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/mcpsubstrates/mcpsubstrates-icon-small-dark.svg",
+    "sha256": "0b39069d7a82b4e91baa68311d39758eaa929dbb8c8d924587aa9f9984aa853b"
+  },
+  {
+    "file": "public/assets/mcpsubstrates-banner-card-dark.png",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/mcpsubstrates/mcpsubstrates-banner-card-dark.png",
+    "sha256": "ecaac43bf10e77083165e0c6235d2ada8b6da078993be5f8fddd14949bfb3fbe"
+  },
+  {
+    "file": "public/assets/mcpsubstrates-icon-light.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/mcpsubstrates/mcpsubstrates-icon-light.svg",
+    "sha256": "240d25fc7e128b21c0ebf322a3b17c131cea4e1af324b2efc1e1ce25d6c17270"
+  },
+  {
+    "file": "public/assets/mcpsubstrates-icon-small-light.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/mcpsubstrates/mcpsubstrates-icon-small-light.svg",
+    "sha256": "0b39069d7a82b4e91baa68311d39758eaa929dbb8c8d924587aa9f9984aa853b"
+  },
+  {
+    "file": "public/assets/mcpsubstrates-banner-card-light.png",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/mcpsubstrates/mcpsubstrates-banner-card-light.png",
+    "sha256": "c7c84fcdf45b2e3603eced3bb30ab6a908b6d008538a66233c849ac3fdc9ce7b"
+  },
+  {
+    "file": "public/assets/armamentarium-icon-dark.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/armamentarium/armamentarium-icon-dark.svg",
+    "sha256": "e59f0c804a8c711973f1802808a7ba5dc645c19f0ad657da001bbd6da9f3765a"
+  },
+  {
+    "file": "public/assets/armamentarium-icon-small-dark.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/armamentarium/armamentarium-icon-small-dark.svg",
+    "sha256": "3fce050363485da4f42c65ad3999dde81e4512f6f87beb99f8bbb541f1556861"
+  },
+  {
+    "file": "public/assets/armamentarium-banner-card-dark.png",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/armamentarium/armamentarium-banner-card-dark.png",
+    "sha256": "ab65fa89145a169a5f98f52bc88b4279e9368abef0641a90facbfb88c5198727"
+  },
+  {
+    "file": "public/assets/armamentarium-icon-light.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/armamentarium/armamentarium-icon-light.svg",
+    "sha256": "bd9701452db3c10024773985e287366d4969d73d70c9b9e05d5d3829bf3e9fed"
+  },
+  {
+    "file": "public/assets/armamentarium-icon-small-light.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/armamentarium/armamentarium-icon-small-light.svg",
+    "sha256": "3fce050363485da4f42c65ad3999dde81e4512f6f87beb99f8bbb541f1556861"
+  },
+  {
+    "file": "public/assets/armamentarium-banner-card-light.png",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/armamentarium/armamentarium-banner-card-light.png",
+    "sha256": "e3dacf1bdcadb180869b8c2c03956df42b0438e28d7e324d9ed154c5c41726f6"
+  },
+  {
+    "file": "public/assets/reclamation-bridge-icon-dark.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/reclamation-bridge/reclamation-bridge-icon-dark.svg",
+    "sha256": "30c87f71ae4437f8325c6f43bd19df55244c18881ed0098c1ce0ca2ae964aaa3"
+  },
+  {
+    "file": "public/assets/reclamation-bridge-icon-small-dark.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/reclamation-bridge/reclamation-bridge-icon-small-dark.svg",
+    "sha256": "5eb5622e0e48383f7c4d4044bb9904778f05982c74602ed6b8a876d094909d99"
+  },
+  {
+    "file": "public/assets/reclamation-bridge-banner-card-dark.png",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/reclamation-bridge/reclamation-bridge-banner-card-dark.png",
+    "sha256": "21ec714423585f853aa38cb5ea7cffd79608ae7f59c8f4f675fc5624159f78d2"
+  },
+  {
+    "file": "public/assets/reclamation-bridge-icon-light.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/reclamation-bridge/reclamation-bridge-icon-light.svg",
+    "sha256": "9b2472d5475df8c1d7b637dc9bb99f550bf85d5772677183363eedf613797a43"
+  },
+  {
+    "file": "public/assets/reclamation-bridge-icon-small-light.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/reclamation-bridge/reclamation-bridge-icon-small-light.svg",
+    "sha256": "5eb5622e0e48383f7c4d4044bb9904778f05982c74602ed6b8a876d094909d99"
+  },
+  {
+    "file": "public/assets/reclamation-bridge-banner-card-light.png",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/reclamation-bridge/reclamation-bridge-banner-card-light.png",
+    "sha256": "cd4647c806baa388ba791a2c2b5f2f97e61e11ff79700696c9a7ec5d5e5bef0e"
+  },
+  {
+    "file": "public/assets/weird-wisdom-icon-dark.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/weird-wisdom/weird-wisdom-icon-dark.svg",
+    "sha256": "e2eb0de5c8f867c47a9804558a862aea647602738139e58dd7d5f3dba8ff7c3b"
+  },
+  {
+    "file": "public/assets/weird-wisdom-icon-small-dark.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/weird-wisdom/weird-wisdom-icon-small-dark.svg",
+    "sha256": "c00af842325b979c73c2c2aedbfae8207e1364fe485d3102161b25857be623a2"
+  },
+  {
+    "file": "public/assets/weird-wisdom-banner-card-dark.png",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/weird-wisdom/weird-wisdom-banner-card-dark.png",
+    "sha256": "7827d061ed9b5d8bd9354f4b09b872eee0b4de3b27b7e4cbfd420f3c95e2d5fe"
+  },
+  {
+    "file": "public/assets/weird-wisdom-icon-light.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/weird-wisdom/weird-wisdom-icon-light.svg",
+    "sha256": "58315a1a6b98fc1421a8843f219746b50085e2ffd15a65b91bcd446dbc1e8c09"
+  },
+  {
+    "file": "public/assets/weird-wisdom-icon-small-light.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/weird-wisdom/weird-wisdom-icon-small-light.svg",
+    "sha256": "c00af842325b979c73c2c2aedbfae8207e1364fe485d3102161b25857be623a2"
+  },
+  {
+    "file": "public/assets/weird-wisdom-banner-card-light.png",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/weird-wisdom/weird-wisdom-banner-card-light.png",
+    "sha256": "010e58468fa56a0fd3ab6abaaf316ffea46a84fd8f23be830ef9c62f19bb4dbb"
+  },
+  {
+    "file": "public/assets/off-the-rails-icon-dark.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/off-the-rails/off-the-rails-icon-dark.svg",
+    "sha256": "079ea8425a5b6b75c248766f3aaadf2a06cab4b123fd6682faa416075272e270"
+  },
+  {
+    "file": "public/assets/off-the-rails-icon-small-dark.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/off-the-rails/off-the-rails-icon-small-dark.svg",
+    "sha256": "9ce1a3f5e906170b1ec4653b629598295ccfa4f8d3a4043675b79df953ac494e"
+  },
+  {
+    "file": "public/assets/off-the-rails-banner-card-dark.png",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/off-the-rails/off-the-rails-banner-card-dark.png",
+    "sha256": "c503002edc84f339be0f3a65d979f3f61d50424f94d7b305de099e1930d7d6fd"
+  },
+  {
+    "file": "public/assets/off-the-rails-icon-light.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/off-the-rails/off-the-rails-icon-light.svg",
+    "sha256": "2c3acdeb04209683e8949603f362028b36c41b9e298e2b4124dba85ea6502185"
+  },
+  {
+    "file": "public/assets/off-the-rails-icon-small-light.svg",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/off-the-rails/off-the-rails-icon-small-light.svg",
+    "sha256": "9ce1a3f5e906170b1ec4653b629598295ccfa4f8d3a4043675b79df953ac494e"
+  },
+  {
+    "file": "public/assets/off-the-rails-banner-card-light.png",
+    "repository": "utp-brand-design-language",
+    "commit": "08d7c90e99935de0259bc646bcce556966f40220",
+    "source": "icons/brands/off-the-rails/off-the-rails-banner-card-light.png",
+    "sha256": "036e334be151cec4d24b6b7ef01064a34319a81564544746a15b26a84063b8a3"
+  },
+  {
+    "file": "src/styles/palette.css",
+    "repository": "utp-canon",
+    "commit": "5990c775011018bfedfc888c502ae417b388e4de",
+    "source": "candidates/design-system/palette.css",
+    "sourceSha256": "57010c1e039bee0d50b37e2dbcf59b8ec1a406708f4396a4a45222b8288abd25",
+    "sha256": "ad3c713766ed65ee07579d39a694c4df28a9fc609b1e32bc625c921f60070882"
+  },
+  {
+    "file": "public/assets/fredoka-OFL.txt",
+    "repository": "@fontsource/fredoka",
+    "version": "5.3.1",
+    "source": "LICENSE",
+    "sha256": "9bbd4f5f107895d5a213579b73821fadd05105241cf4360e86050199fcfd6034"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "schedule": "Schedule to come.",
+  "shows": [
+    {"name":"The Forge: Through My Eyes","description":"The work as it happens, from the Tinkerer's point of view.","roles":[{"name":"Eyes","description":"The Tinkerer's view"},{"name":"Bench","description":"The workbench"},{"name":"Wide","description":"The wider working area"},{"name":"Screen","description":"The screen capture"}]},
+    {"name":"Ask Uncle Tallest","description":"Questions and explanations from Uncle Tallest."}
+  ]
+}

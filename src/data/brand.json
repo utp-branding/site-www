@@ -1,0 +1,11 @@
+{
+  "studio":{
+    "name":"Uncle Tallest Productions",
+    "signature":"/assets/utp-oneline.png",
+    "badge":"/assets/utp-tallest.svg",
+    "badgePng":"/assets/utp-tallest-512.png",
+    "provenance":"Signature: UTP brand design language · 08d7c90. Woven badge: UTP canon · 5990c77."
+  },
+  "kits":["mcpsubstrates","armamentarium","reclamation-bridge","weird-wisdom","off-the-rails"],
+  "guidance":["Give the mark clear space around the artwork, including its glow and sparks.","Choose the supplied dark or light version for its background.","Keep the original proportions, cant, colors and artwork. Do not stretch, crop, redraw or recolor the marks."]
+}

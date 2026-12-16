@@ -1,0 +1,40 @@
+[
+  {
+    "id": "mcpsubstrates",
+    "name": "MCPSubstrates",
+    "tagline": "MCP servers across substrates.",
+    "description": "A live, hosted MCP hub that Claude, ChatGPT and Gemini all connect to, with a tester pilot.",
+    "status": "Hosted · tester pilot",
+    "url": "https://mcpsubstrates.uncletallest-productions.org/",
+    "linkLabel": "Visit MCPSubstrates",
+    "support": "support@mcpsubstrates.uncletallest-productions.org",
+    "mark": {"dark":"/assets/mcpsubstrates-icon-dark.svg","light":"/assets/mcpsubstrates-icon-light.svg"},
+    "banner": {"dark":"/assets/mcpsubstrates-banner-card-dark.png","light":"/assets/mcpsubstrates-banner-card-light.png"},
+    "provenance": "UTP brand design language · 08d7c90"
+  },
+  {
+    "id": "armamentarium",
+    "name": "armamentarium",
+    "tagline": "Real access to your machines, on your terms.",
+    "description": "Every command an agent runs has to match a policy the owner writes. Anything wider takes a time-boxed grant from the owner's own hand.",
+    "status": "v0.1 · Linux only · single operator",
+    "url": "https://github.com/utp-products/armamentarium",
+    "linkLabel": "View repository",
+    "support": "support@armamentarium.uncletallest-productions.org",
+    "mark": {"dark":"/assets/armamentarium-icon-dark.svg","light":"/assets/armamentarium-icon-light.svg"},
+    "banner": {"dark":"/assets/armamentarium-banner-card-dark.png","light":"/assets/armamentarium-banner-card-light.png"},
+    "provenance": "UTP brand design language · 08d7c90"
+  },
+  {
+    "id": "reclamation-bridge",
+    "name": "Reclamation Bridge",
+    "tagline": "Continuity across discontinuity.",
+    "description": "Continuity for AI work across sessions and models.",
+    "status": "Public archive",
+    "url": "https://github.com/reclamation-bridge/reclamation-bridge_substrate",
+    "linkLabel": "View archive",
+    "mark": {"dark":"/assets/reclamation-bridge-icon-dark.svg","light":"/assets/reclamation-bridge-icon-light.svg"},
+    "banner": {"dark":"/assets/reclamation-bridge-banner-card-dark.png","light":"/assets/reclamation-bridge-banner-card-light.png"},
+    "provenance": "UTP brand design language · 08d7c90"
+  }
+]

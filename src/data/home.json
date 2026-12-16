@@ -1,0 +1,11 @@
+{
+  "introduction": "Software, writing and a few shows, brought to you by the fine folks at Uncle Tallest Productions.",
+  "purpose": "We build tools for the work, and help folks understand how the work gets done.",
+  "featured": "mcpsubstrates",
+  "selected": ["armamentarium", "reclamation-bridge"],
+  "entries": [
+    {"name":"Voices","description":"Weird Wisdom and Off the Rails, two frequencies from the same station.","url":"/voices/","label":"Find your frequency"},
+    {"name":"Streams","description":"The Forge: Through My Eyes, Ask Uncle Tallest and the stream.","url":"/streams/","label":"See the shows"},
+    {"name":"About","description":"The Tinkerer, the studio and the Committee of Lunatics.","url":"/about/","label":"Meet the station"}
+  ]
+}

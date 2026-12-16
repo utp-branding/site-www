@@ -1,0 +1,24 @@
+[
+  {
+    "id":"weird-wisdom",
+    "name":"Weird Wisdom",
+    "voice":"Uncle Tallest",
+    "description":"Irreverent cognitive maps for the code that trips up human brains. Color-coded. Punchy. Ships fast.",
+    "url":"https://blog.uncletallest-productions.org/weird-wisdom/",
+    "posts":[{"title":"How to Read forEach","url":"https://blog.uncletallest-productions.org/weird-wisdom/how-to-read-foreach/","description":"A color-coded bridge for reading JavaScript's forEach."}],
+    "mark":{"dark":"/assets/weird-wisdom-icon-dark.svg","light":"/assets/weird-wisdom-icon-light.svg"},
+    "banner":{"dark":"/assets/weird-wisdom-banner-card-dark.png","light":"/assets/weird-wisdom-banner-card-light.png"},
+    "provenance":"UTP brand design language · 08d7c90"
+  },
+  {
+    "id":"off-the-rails",
+    "name":"Off the Rails",
+    "voice":"Pliny, the Moderately Informed",
+    "description":"Engineering with a neurodivergent brain. Honest about the walls. Occasionally useful about the workarounds.",
+    "url":"https://blog.uncletallest-productions.org/off-the-rails/",
+    "posts":[{"title":"Choosing a Working Stack That Works","url":"https://blog.uncletallest-productions.org/off-the-rails/choosing-a-working-stack/","description":"Choosing tools with the way you work in mind."}],
+    "mark":{"dark":"/assets/off-the-rails-icon-dark.svg","light":"/assets/off-the-rails-icon-light.svg"},
+    "banner":{"dark":"/assets/off-the-rails-banner-card-dark.png","light":"/assets/off-the-rails-banner-card-light.png"},
+    "provenance":"UTP brand design language · 08d7c90"
+  }
+]

@@ -1,0 +1,7 @@
+.section { margin-block: clamp(2.5rem, 5vw, 4.5rem); }
+.section__header { display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:.5rem 1rem; margin-bottom:1rem; }
+.section__header h2 { margin-bottom:.2rem; }
+.section__header p { color:var(--text-muted); margin: .5rem 0 0; max-width:65ch; }
+.section__header > a { flex-shrink:0; }
+.page-intro { margin-bottom: clamp(2rem, 4vw, 3rem); }
+.page-intro p { color:var(--text-muted); max-width:70ch; font-size:1.07rem; }

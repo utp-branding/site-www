@@ -1,0 +1,96 @@
+/* Copied from utp-canon commit 5990c775011018bfedfc888c502ae417b388e4de. */
+/* Uncle Tallest Productions palette. GENERATED from tokens.json by build_css.py:
+ * edit tokens.json in canon, not this file. */
+
+:root {
+  --purple-interactive: #7864ff;
+  --purple-decorative: #b565d8;
+  --fire-gold: #FF9201;
+  --temper-straw: #e6c06a;
+  --temper-straw-dark: #6e5214;
+  --temper-purple: #7b4aa8;
+  --temper-blue: #3b6ea8;
+  --fire-orange: #D43600;
+  --fire-sienna: #890201;
+  --fire-deep: #400000;
+  --fire-bronze: #9f5a1e;
+  --teal-vivid: #00d4f5;
+  --teal-calm: #00c8e0;
+  --accent-green: #4db84d;
+  --bg: #0a0a0a;
+  --bg-card: #161616;
+  --bg-hover: #1e1e1e;
+  --text: #e8e8e8;
+  --text-muted: #b8b8b8;
+  --text-dim: #888888;
+  --border: rgba(255, 255, 255, 0.08);
+  --tier-crew: var(--purple-interactive);
+  --tier-crew-secondary: var(--purple-decorative);
+  --tier-crew-bg: rgba(120, 100, 255, 0.08);
+  --tier-crew-border: rgba(120, 100, 255, 0.25);
+  --tier-crew-border-hover: var(--purple-interactive);
+  --tier-product: var(--fire-gold);
+  --tier-product-depth: var(--fire-orange);
+  --tier-product-anchor: var(--fire-sienna);
+  --tier-product-bg: rgba(255, 146, 1, 0.08);
+  --tier-product-border: rgba(255, 146, 1, 0.25);
+  --tier-product-border-hover: var(--fire-gold);
+  --tier-presentation: var(--teal-vivid);
+  --tier-presentation-bg: rgba(0, 212, 245, 0.08);
+  --tier-presentation-border: rgba(0, 212, 245, 0.25);
+  --tier-presentation-border-hover: var(--teal-vivid);
+  --weird-wisdom-accent: var(--purple-interactive);
+  --off-the-rails-accent: var(--purple-decorative);
+  --brand-gold: var(--temper-straw);
+  --sticker-outline: #ffffff;
+  --sticker-stroke: #7d808b;
+  --stream-base: #1a1006;
+  --stream-amber: #f2a93b;
+  --stream-stroke: #9aa0a6;
+  --stream-gradient-1: #3d0b0b;
+  --stream-gradient-2: #a8380d;
+  --stream-gradient-3: #d9540a;
+  --mascot-green: #8fc77a;
+  --mascot-green-deep: #6fa35a;
+  --mascot-green-light: #9bcb86;
+  --lens-scriptor: var(--purple-interactive);
+  --lens-moas: var(--purple-decorative);
+  --lens-operator: var(--temper-straw);
+  --on-lens: var(--stream-base);
+  --forge-accent: var(--fire-bronze);
+  --on-forge: var(--sticker-outline);
+  --office-gubernator: var(--temper-straw);
+  --office-famulus: var(--teal-vivid);
+  --office-scriptor: var(--purple-interactive);
+  --office-curator: var(--purple-decorative);
+  --office-villator: #9caf88;
+  --badge-rondel: var(--badge-steel);
+  --badge-ground: #161616;
+  --badge-steel: #7d808b;
+  --badge-paper: #e8e8e8;
+  --badge-silver: #b8b8b8;
+  --badge-brass: var(--temper-straw);
+  --parent-glow: var(--fire-gold);
+  --mark-metal: var(--badge-silver);
+  --mark-differenced: var(--fire-bronze);
+  --link: #8fb4e0;
+}
+
+.theme-light,
+[data-theme="light"] {
+  --accent-green: #2a8a2a;
+  --bg: #f5f5f0;
+  --bg-card: #ffffff;
+  --bg-hover: #f0f0eb;
+  --text: #1a1e1a;
+  --text-muted: #3a4a3a;
+  --text-dim: #5a6a5a;
+  --border: rgba(0, 0, 0, 0.1);
+  --tier-presentation: var(--teal-calm);
+  --tier-presentation-bg: rgba(0, 200, 224, 0.08);
+  --tier-presentation-border: rgba(0, 200, 224, 0.25);
+  --tier-presentation-border-hover: var(--teal-calm);
+  --brand-gold: var(--temper-straw-dark);
+  --mark-metal: var(--badge-steel);
+  --link: #2f5d94;
+}

@@ -1,0 +1,14 @@
+{
+  "title":"Work with me",
+  "name":"Jerry Jackson, aka Uncle Tallest",
+  "place":"Austin, TX · remote",
+  "lede":"I build agentic tooling and the infrastructure under it, then explain it to the people who'll use it.",
+  "rolesIntro":"Full-time and contract, all three:",
+  "roles":["Agentic orchestration and AI tooling engineering.","Developer relations and developer advocacy.","Contract builds."],
+  "selected":["mcpsubstrates","armamentarium","reclamation-bridge"],
+  "contract":{"name":"A contract build (client unnamed).","description":"A production website, delivered end to end for a community organisation."},
+  "earlier":"Fifteen years of operations and infrastructure. At Infochimps (2012 to 2013) I was the IPSec expert who learned Ruby in 48 hours and shipped code that ran for years. I'm always ready to learn the next thing.",
+  "community":"Claude & Coffee Austin, and ",
+  "communityLink":"the stream.",
+  "resume":"Résumé: available on request, at the same address."
+}

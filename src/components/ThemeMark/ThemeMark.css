@@ -1,0 +1,5 @@
+.theme-mark { display:block; flex-shrink:0; }
+.theme-mark img { display:block; max-width:100%; height:auto; object-fit:contain; }
+.theme-mark .theme-mark__light { display:none; }
+[data-theme="light"] .theme-mark .theme-mark__dark { display:none; }
+[data-theme="light"] .theme-mark .theme-mark__light { display:block; }

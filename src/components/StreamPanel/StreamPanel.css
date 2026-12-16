@@ -1,0 +1,10 @@
+.stream-panel { padding:clamp(1.25rem,2.5vw,2rem); }
+.stream-panel p { color:var(--text-muted); }
+.stream-panel__roles { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%, 10rem),1fr)); gap:.65rem; margin:1.3rem 0 0; }
+.stream-panel__roles > div { border-left:3px solid var(--camera-color); padding:.45rem .75rem; background:var(--bg); }
+.stream-panel__roles dt { font-weight:650; }
+.stream-panel__roles dd { margin:0; color:var(--text-muted); font-size:.875rem; }
+[data-role="eyes"] { --camera-color:var(--temper-straw); }
+[data-role="bench"] { --camera-color:var(--fire-bronze); }
+[data-role="wide"] { --camera-color:var(--temper-purple); }
+[data-role="screen"] { --camera-color:var(--temper-blue); }

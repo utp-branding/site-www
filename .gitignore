@@ -1,0 +1,11 @@
+# Internal working references (never publish)
+/site-www-brief.md
+/site-www-outline.md
+
+# Local dependencies, generated output, and review artifacts
+/node_modules/
+/build/
+/dist/
+/.react-router/
+/.npm-cache/
+/.review/

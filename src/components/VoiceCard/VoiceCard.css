@@ -1,0 +1,12 @@
+.voice-card { padding:clamp(1rem, 2vw, 1.65rem); display:flex; flex-direction:column; gap:1rem; border-top:3px solid var(--voice-accent); }
+.voice-card--weird-wisdom { --voice-accent:var(--weird-wisdom-accent); }
+.voice-card--off-the-rails { --voice-accent:var(--off-the-rails-accent); }
+.voice-card__identity { display:flex; gap:.9rem; align-items:center; }
+.voice-card__identity .theme-mark { width:5rem; }
+.voice-card__identity h2 { font-size:clamp(1.28rem, 1.7vw, 1.65rem); margin:0 0 .25rem; }
+.voice-card p { color:var(--text-muted); margin:0; }
+.voice-card__persona { font-size:.9rem; }
+.voice-card__reading { border-top:1px solid var(--border); padding-top:1rem; margin-top:auto; }
+.voice-card__reading h3 { font: 650 1rem/1.18 system-ui,sans-serif; margin:0 0 .5rem; }
+.voice-card__reading p { font-size:.95rem; margin-top:.25rem; }
+.voice-card__all { align-self:flex-start; margin-top:.25rem; }
