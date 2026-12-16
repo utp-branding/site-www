@@ -26,6 +26,7 @@ for (const [path, page] of Object.entries(pages)) {
   assert(html.includes('rel="canonical" href="'+links.canonical+path+'"'), 'canonical missing '+path);
   assert(html.includes('name="description"') && html.includes('property="og:image"'), 'metadata missing '+path);
   assert(html.indexOf('localStorage.getItem') < html.indexOf('rel="stylesheet"'), 'theme init before CSS '+path);
+  assert(!html.includes('data-surface=') && !html.includes('utp-review-surface'), 'local comparison markup leaked '+path);
   assert(!html.includes('Hey developer'), 'hydration fallback '+path);
   for (const [,href] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
     if (href.startsWith('/')) {
@@ -91,6 +92,11 @@ const scan = async dir => {
   }
   return n;
 };
+const cssFiles=(await readdir(join(root,'assets'))).filter(name=>name.endsWith('.css'));
+const css=(await Promise.all(cssFiles.map(name=>readFile(join(root,'assets',name),'utf8')))).join('\n');
+assert(css.includes('backdrop-filter:blur(8px)'),'approved glass CSS missing');
+assert(css.includes('prefers-reduced-transparency'),'opaque fallback CSS missing');
+assert(!css.includes('data-surface'),'local comparison CSS leaked');
 const count=await scan(root);
 console.log('PASS sitemap, 404 file, '+assets.length+' source hashes, '+localRefs.size+' unique local references, '+count+' allow-listed artifact files and scan known-hit control.');
 console.log('External URL roster (not a network test):\n'+[...external].sort().join('\n'));

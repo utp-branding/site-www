@@ -10,8 +10,8 @@ const chrome=await launch({chromePath:process.env.CHROME_PATH||'/usr/bin/google-
 const results=[];
 try{
   for(const theme of ['dark','light']){
-    for(const surface of ['solid','glass']){
-      for(const path of surface==='solid'?Object.keys(pages).filter(p=>p!=='/404.html'):['/','/projects/','/voices/']){
+    for(const surface of ['glass','solid']){
+      for(const path of surface==='glass'?Object.keys(pages).filter(p=>p!=='/404.html'):['/','/projects/','/voices/']){
         const url=server.origin+path+'?theme='+theme+'&surface='+surface;
         const label=(path==='/'?'home':path.replace(/^\/|\/$/g,''))+'-'+theme+'-'+surface;
         try{

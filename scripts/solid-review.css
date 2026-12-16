@@ -1,0 +1,8 @@
+/* Local comparison: return presentation cards to the original solid recipe. */
+html[data-surface="solid"] .mark-card.surface,
+html[data-surface="solid"] .voice-card.surface {
+  background: var(--bg-card);
+  backdrop-filter: none;
+  border-color: var(--border);
+}
+html[data-surface="solid"] .voice-card.surface { border-top-color: var(--voice-accent); }

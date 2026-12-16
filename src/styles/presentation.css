@@ -1,0 +1,15 @@
+/* Station presentation cards: opaque baseline, restrained glass when supported. */
+@supports (backdrop-filter: blur(8px)) {
+  .mark-card.surface, .voice-card.surface {
+    background: color-mix(in srgb, var(--bg-card) 74%, transparent);
+    backdrop-filter: blur(8px);
+    border-color: var(--border-strong);
+  }
+  .voice-card.surface { border-top-color: var(--voice-accent); }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-reduced-motion: reduce) {
+  .mark-card.surface, .voice-card.surface {
+    background: var(--bg-card);
+    backdrop-filter: none;
+  }
+}

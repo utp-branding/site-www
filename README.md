@@ -28,8 +28,8 @@ npm run test:browser
 npm run test:lighthouse
 ```
 
-The comparison server accepts `?surface=solid` or `?surface=glass`, and optionally `&theme=dark` or `&theme=light`. The experimental stylesheet runs only on this local comparison server; it is not part of the production build. Solid is the default.
+The comparison server accepts `?surface=solid` or `?surface=glass`, and optionally `&theme=dark` or `&theme=light`. Restrained glass is the default presentation-card treatment in the production stylesheet, with opaque fallback when required. The former solid card treatment remains an explicit local-only comparison; its override stylesheet is not part of the production build.
 
-The browser test starts its own loopback preview and needs an installed Chrome executable (set `CHROME_PATH` if necessary). Screenshots, the comparison gallery, and test output are under `.review/`. Lighthouse uses the same local-only comparison server.
+The browser test starts production-style and local comparison loopback previews and needs an installed Chrome executable (set `CHROME_PATH` if necessary). Screenshots, the comparison gallery, and test output are under `.review/`. Lighthouse uses the same local-only comparison server.
 
 Do not publish the local review files or internal working documents. Canon sources are copied, not modified by the website. No deployment occurs from these commands.

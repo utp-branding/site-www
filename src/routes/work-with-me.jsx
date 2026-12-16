@@ -11,6 +11,7 @@ export default function WorkWithMe() {
       <p className="work-header__name">{work.name}</p>
       <p className="work-header__place">{work.place}</p>
       <p className="work-header__lede">{work.lede}</p>
+      <p className="work-header__contact"><a href={'mailto:' + links.professional}>{links.professional}</a></p>
     </PageIntro>
     <Section title="Roles I'm after" id="roles" className="prose"><p>{work.rolesIntro}</p><ol>{work.roles.map(role => <li key={role}>{role}</li>)}</ol></Section>
     <Section title="Selected work" id="selected-work">

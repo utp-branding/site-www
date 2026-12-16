@@ -48,12 +48,13 @@ export default function Header() {
         </a>
       </div>
       <div className="station-header__nav-frame">
-        <div className="station-header__nav-inner">
-          <nav aria-label="Primary" className="station-header__nav">
-            {navigation.map(([label, href]) => <a key={href} href={href} aria-current={path === href ? 'page' : undefined} className={href === '/work-with-me/' ? 'station-header__work' : undefined}>{label}</a>)}
-          </nav>
+        <nav aria-label="Primary" className="station-header__nav-inner">
+          <div className="station-header__nav">
+            {navigation.slice(0, -1).map(([label, href]) => <a key={href} href={href} aria-current={path === href ? 'page' : undefined}>{label}</a>)}
+          </div>
+          <a className="station-header__work" href="/work-with-me/" aria-current={path === '/work-with-me/' ? 'page' : undefined}>Work with me</a>
           <ThemeToggle />
-        </div>
+        </nav>
       </div>
     </header>
   );

@@ -6,7 +6,7 @@ const root = resolve('build/client');
 const port = Number(process.env.PORT || 4173);
 const mime = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.woff2':'font/woff2','.woff':'font/woff','.xml':'application/xml; charset=utf-8','.txt':'text/plain; charset=utf-8'};
 const review = process.env.REVIEW === '1';
-const glass = review ? await readFile('scripts/glass-review.css', 'utf8') : '';
+const solid = review ? await readFile('scripts/solid-review.css', 'utf8') : '';
 const server = createServer(async (req,res) => {
   try {
     const url = new URL(req.url,'http://localhost');
@@ -25,16 +25,16 @@ const server = createServer(async (req,res) => {
     let body = await readFile(file);
     if (review && extname(file)==='.html') {
       // Local only: preserve the requested treatment across ordinary anchor loads by preference cookie.
-      const cookieGlass = /(?:^|;\s*)utp-review-surface=glass(?:;|$)/.test(req.headers.cookie || '');
+      const cookieSolid = /(?:^|;\s*)utp-review-surface=solid(?:;|$)/.test(req.headers.cookie || '');
       const requested = url.searchParams.get('surface');
-      const useGlass = requested === 'glass' || (requested !== 'solid' && cookieGlass);
+      const useSolid = requested === 'solid' || (requested !== 'glass' && cookieSolid);
       if (requested === 'solid' || requested === 'glass') res.setHeader('Set-Cookie','utp-review-surface='+requested+'; Path=/; SameSite=Lax');
       const theme = url.searchParams.get('theme');
       if (theme === 'light' || theme === 'dark') {
         body = Buffer.from(body.toString().replace('<head>', '<head><script>try{localStorage.setItem("ut-theme",'+JSON.stringify(theme)+')}catch{}</script>'));
       }
-      if (useGlass) {
-        body = Buffer.from(body.toString().replace('<html ', '<html data-surface="glass" ').replace('</head>','<style>'+glass+'</style></head>'));
+      if (useSolid) {
+        body = Buffer.from(body.toString().replace('<html ', '<html data-surface="solid" ').replace('</head>','<style>'+solid+'</style></head>'));
       }
     }
     res.writeHead(status,{'Content-Type':mime[extname(file)] || 'application/octet-stream', 'Cache-Control':'no-store'});

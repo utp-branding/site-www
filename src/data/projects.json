@@ -3,7 +3,7 @@
     "id": "mcpsubstrates",
     "name": "MCPSubstrates",
     "tagline": "MCP servers across substrates.",
-    "description": "A live, hosted MCP hub that Claude, ChatGPT and Gemini all connect to, with a tester pilot.",
+    "description": "A live, hosted MCP hub that Claude, ChatGPT and Gemini all connect to, with a tester pilot accepting applications.",
     "status": "Hosted · Tester applications open",
     "url": "https://mcpsubstrates.uncletallest-productions.org/",
     "linkLabel": "Visit MCPSubstrates",
