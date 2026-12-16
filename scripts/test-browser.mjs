@@ -163,7 +163,7 @@ try{
       const [a,b]=await Promise.all([work.boundingBox(),button.boundingBox()]);
       assert(Math.abs(a.y-b.y)<2,'320px second row alignment');
       await p.evaluate(()=>document.documentElement.style.fontSize='200%');
-      assert(await p.locator('nav').evaluate(nav=>nav.scrollWidth<=nav.clientWidth+1),'enlarged navigation overflow');
+      assert(await p.getByRole('navigation',{name:'Primary'}).evaluate(nav=>nav.scrollWidth<=nav.clientWidth+1),'enlarged navigation overflow');
       assert(await work.isVisible()&&await button.isVisible());
     }finally{await ctx.close()}
   });
