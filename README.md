@@ -33,3 +33,27 @@ The comparison server accepts `?surface=solid` or `?surface=glass`, and optional
 The browser test starts production-style and local comparison loopback previews and needs an installed Chrome executable (set `CHROME_PATH` if necessary). Screenshots, the comparison gallery, and test output are under `.review/`. Lighthouse uses the same local-only comparison server.
 
 Do not publish the local review files or internal working documents. Canon sources are copied, not modified by the website. No deployment occurs from these commands.
+
+## GitHub Pages
+
+The GitHub repository is a push mirror of the Forgejo source. The Pages workflow
+uses the `build/client/` artifact only, with locked dependencies, the static
+build checks and SHA-pinned official GitHub Actions. It does not publish on
+ordinary pushes to `main`.
+
+In the GitHub mirror, select **Settings → Pages → Source → GitHub Actions**.
+Verify the domain at organization level, then assign
+`www.uncletallest-productions.org` in the repository's Pages settings. The
+workflow checks the custom-domain root before a release; it does not modify DNS.
+The `github-pages` environment must permit approved releases from `v*` tags
+and the approved manual-dispatch branch.
+
+- **Build-only check:** manually run the workflow with **publish** unchecked.
+  The workflow builds, tests and uploads the Pages artifact without deploying it.
+- **Release:** after review, push the approved `vYYYY.MM.N` tag to the Forgejo
+  source for mirroring, or manually run the workflow with **publish** checked.
+  Both paths require the build checks to pass before deployment.
+
+The repository's Pages settings (not the artifact's `CNAME` alone) are authoritative
+for custom-domain association. DNS cutover and HTTPS enforcement are release
+steps; normal site development does not change them.
